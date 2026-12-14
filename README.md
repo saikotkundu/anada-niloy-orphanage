@@ -1,4 +1,4 @@
-# 🏠 Orphanage Management System
+# 🏠 Orphanage Management System - C# Project
 
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 ![Language](https://img.shields.io/badge/Language-C%23-blue)
